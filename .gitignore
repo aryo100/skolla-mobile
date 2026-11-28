@@ -4,6 +4,7 @@
 .idea/
 *.iml
 *.ps1
+*.md
 local.properties
 
 # Generated build and native intermediates
