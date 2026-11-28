@@ -1,0 +1,36 @@
+# Local caches and IDE state
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+
+# Generated build and native intermediates
+**/build/
+**/.cxx/
+**/.externalNativeBuild/
+captures/
+dist/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Logs, temporary files and heap dumps
+*.log
+*.tmp
+*.bak
+*.hprof
+
+# Local credentials and signing keys
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+key.properties
+keystore.properties
+
+# OS metadata
+.DS_Store
+Thumbs.db
