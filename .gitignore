@@ -3,6 +3,7 @@
 .kotlin/
 .idea/
 *.iml
+*.ps1
 local.properties
 
 # Generated build and native intermediates
