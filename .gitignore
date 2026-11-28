@@ -12,8 +12,8 @@ local.properties
 **/.cxx/
 **/.externalNativeBuild/
 captures/
-dist/
-*.apk
+# dist/
+# *.apk
 *.aab
 *.ap_
 *.dex
